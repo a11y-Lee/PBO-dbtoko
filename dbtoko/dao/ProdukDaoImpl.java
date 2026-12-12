@@ -2,7 +2,7 @@ package dbtoko.dao;
 
 import java.sql.*;
 import java.util.*;
-import model.Produk;
+import dbtoko.model.Produk;
 import util.KoneksiDB;
 
 public class ProdukDaoImpl implements ProdukDao {
