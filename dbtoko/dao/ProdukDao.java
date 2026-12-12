@@ -2,7 +2,7 @@ package dbtoko.dao;
 
 import java.util.List;
 
-import model.Produk;
+import dbtoko.model.Produk;
 
 public interface ProdukDao {
     void insert(Produk p) throws Exception;
