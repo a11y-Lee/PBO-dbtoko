@@ -1,7 +1,7 @@
 package dbtoko.app;
 
-import dao.*;
-import model.Produk;
+import dbtoko.dao.*;
+import dbtoko.model.Produk;
 
 public class Main {
     public static void main(String[] args) throws Exception {
